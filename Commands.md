@@ -9,12 +9,16 @@ Every command listed here starts with: `/randomyzer`.
 
 # Config options
 
-Theese ones start with: `/randomyzer config`.
+These ones start with: `/randomyzer config`.
 
 | Config option name | Description | Possible Values            |
 | ------------------ | ----------- | -------------------------- |
 | `itemQuantity`     | Controls how many items each player gets.<br>`itemDistribution` changes the behaviour of it. | Any number from 1 to 2304.<br>(2304 is the maximum amount of items<br> that stack to 64 that fit in an inventory) |
-| `itemDistribution` | Controls how players recive the items.<br>More here: https://google.com | Possible values:<br> > `bossbar`<br> > `bossbar`<br> > `bossbar`<br> > `bossbar`<br> > `bossbar` |
-| `timerDisplayMode` | -           | Possible values:<br> > `bossbar`<br> > `bossbar`<br> > `bossbar`<br> > `bossbar`<br> > `bossbar` |
-| `timerDuration`    | -           | Any non-negaive number.   |
-| `cycleSound`       | -           | Possible values:<br> > `bossbar`<br> > `bossbar`<br> > `bossbar`<br> > `bossbar`<br> > `bossbar` |
+| `itemDistribution` | Controls how players recive the items.<br>More here: https://google.com | > `randomMultipleItems`<br> > `randomSameItem`<br> > `sameMultipleItems`<br> > `sameSameItem` |
+| `timerDisplayMode` | Controls how the countdown is shown.<br>Examples here: https://google.com | > `bossbar`<br> > `actionbarAsText`<br> > `actionbarAsProgress`<br> > `experience`<br> > `hidden` |
+| `timerDuration`    | Controls how much time should pass between item drops.<br>Measured in seconds. | Any number above 0 works. |
+| `cycleSound`       | Controls what sound plays at the end of each item drop. | > `experience`<br> > `itemPickup`<br> > `none` |
+
+# Filters
+
+These ones start with `/randomyzer config filters`
