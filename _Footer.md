@@ -1,4 +1,3 @@
-<hr>
 <p align="center">
     <a href="https://github.com/barnabasd/Randomyzer/wiki"><img src="https://raw.githubusercontent.com/barnabasd/Randomyzer/master/images/card_wiki.png" alt="Card 1" width="100" height="100" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
     <a href="https://www.curseforge.com/minecraft/mc-mods/randomyzermod"><img src="https://raw.githubusercontent.com/barnabasd/Randomyzer/master/images/card_cf.png" alt="Card 2" width="100" height="100" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
