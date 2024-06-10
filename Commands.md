@@ -18,7 +18,3 @@ These ones start with: `/randomyzer config`.
 | `timerDisplayMode` | Controls how the countdown is shown.<br>Examples here: https://google.com | > `bossbar`<br> > `actionbarAsText`<br> > `actionbarAsProgress`<br> > `experience`<br> > `hidden` |
 | `timerDuration`    | Controls how much time should pass between item drops.<br>Measured in seconds. | Any number above 0 works. |
 | `cycleSound`       | Controls what sound plays at the end of each item drop. | > `experience`<br> > `itemPickup`<br> > `none` |
-
-# Filters
-
-These ones start with `/randomyzer config filters`
