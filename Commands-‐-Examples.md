@@ -15,8 +15,8 @@ Here are examples on what each setting looks like in game:
 
 | Value                 | Image             |
 | --------------------- | ----------------- |
-| `bossbar`             | ![](https://dummyimage.com/300x75/fff/000) |
-| `actionbarAsText`     | ![](https://dummyimage.com/300x75/fff/000) |
-| `actionbarAsProgress` | ![](https://dummyimage.com/300x75/fff/000) |
-| `experience`          | ![](https://dummyimage.com/300x75/fff/000) |
-| `hidden`              | ![](https://dummyimage.com/300x75/fff/000) |
+| `bossbar`             | ![](https://raw.githubusercontent.com/barnabasd/Randomyzer/master/images/timer_1.png) |
+| `actionbarAsText`     | ![](https://raw.githubusercontent.com/barnabasd/Randomyzer/master/images/timer_2.png) |
+| `actionbarAsProgress` | ![](https://raw.githubusercontent.com/barnabasd/Randomyzer/master/images/timer_3.png) |
+| `experience`          | ![](https://raw.githubusercontent.com/barnabasd/Randomyzer/master/images/timer_4.png) |
+| `hidden`              | Well... It's hidden. |
