@@ -1,5 +1,3 @@
-# Advanced commands
-
 ## Item distribution
 
 In this example there are two players and `itemQuantity` is set to 2.
